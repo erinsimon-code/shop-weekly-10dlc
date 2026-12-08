@@ -29,7 +29,7 @@ export default function DetailsFields({ values, phoneError, onChange }: Props) {
       </div>
 
       <div>
-        <label htmlFor="phone" className="block mb-1.5" style={labelStyle}>Mobile phone (required only if you choose texts)</label>
+        <label htmlFor="phone" className="block mb-1.5" style={labelStyle}>Mobile number (optional)</label>
         <input id="phone" name="phone" type="tel" autoComplete="tel"
           value={values.phone} onChange={onChange} placeholder="10-digit mobile number"
           aria-invalid={phoneError ? true : undefined}
@@ -38,6 +38,7 @@ export default function DetailsFields({ values, phoneError, onChange }: Props) {
         {phoneError && (
           <p id="phoneError" role="alert" className="mt-2 text-sm" style={{ color: RED }}>{phoneError}</p>
         )}
+        <p className="mt-2 text-xs" style={{ color: 'var(--sw-muted)' }}>Required only if you check a text message box below.</p>
       </div>
     </>
   );

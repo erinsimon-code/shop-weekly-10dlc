@@ -25,8 +25,8 @@ export const siteConfig = {
   hours: 'We reply to messages within 2 business days.',
   lastUpdated: 'December 7, 2026',
 
-  // Front-end only company ID accepted by the sign-up form
-  demoCompanyId: '1234',
+  // Front-end only Subscriber Login accepted by the sign-up form
+  demoSubscriberLogin: '1234',
 
   siteTitle: `${BRAND_NAME} | Brand-new tech and home, delivered`,
   siteDescription: `${BRAND_NAME} is an online store operated by ${LEGAL_ENTITY} selling brand-new electronics and home goods. Pay in full or choose from multiple convenient financing options at checkout.`,
